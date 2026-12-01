@@ -30,7 +30,7 @@
     "*.css": "stylelint --fix"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.7",
+    "@astrojs/cloudflare": "^14.4.9",
     "@astrojs/react": "^7.0.1",
     "astro": "^7.4.11",
     "clsx": "^2.1.1",
