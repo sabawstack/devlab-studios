@@ -32,7 +32,7 @@
   "dependencies": {
     "@astrojs/cloudflare": "^14.4.7",
     "@astrojs/react": "^7.0.1",
-    "astro": "^7.4.11",
+    "astro": "^7.4.13",
     "clsx": "^2.1.1",
     "embla-carousel-autoplay": "^8.6.0",
     "embla-carousel-react": "^8.6.0",
